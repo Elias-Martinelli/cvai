@@ -1,0 +1,44 @@
+[project]
+name = "kcalcv"
+version = "0.1.0"
+description = "Calorie estimation from food photos: segmentation + depth vs. vision LLMs (HSLU CVAI homework)"
+readme = "README.md"
+authors = [
+    { name = "Elias Martinelli" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.18.0",
+    "gradio>=6.33.0",
+    "numpy>=2.5.5",
+    "openai>=3.66.0",
+    "pandas>=3.1.2",
+    "pillow>=13.0.0",
+    "pillow-heif>=1.9.0",
+    "python-dotenv>=1.2.4",
+    "scikit-image>=0.26.0",
+    "scipy>=1.18.1",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+]
+
+[project.scripts]
+kcalcv = "kcalcv.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.12.18,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
