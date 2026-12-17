@@ -14,8 +14,7 @@ wheels/
 
 # Data, models and results (see README for where the data comes from)
 data/
-models/
-runs/
+models/*.pt
 
 # Course material (HSLU, not ours to publish)
 unterlagen/
