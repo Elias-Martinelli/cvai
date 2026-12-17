@@ -8,8 +8,8 @@ import numpy as np
 import pandas as pd
 import torch
 
-from kcalcv import benchmark, data, depth, features, gradcam
-from kcalcv.llm import EstimateCache, estimate_photo
+from kcalcv import audience, benchmark, data, depth, features, gradcam
+from kcalcv.llm import PROMPT, EstimateCache, estimate_photo
 from kcalcv.model import VARIANTS, to_input, to_scalars
 from kcalcv.own import predict_photo
 from kcalcv.train import load_model
@@ -84,6 +84,7 @@ class Demo:
         self.rgb_model = load_model(rgb_ckpt, self.device) if rgb_ckpt.exists() else None
         self.estimators = _estimators(providers)
         self.cache = EstimateCache(llm_cache)
+        self.board = audience.Board()
 
     def _llm_lines(self, photo: Path) -> list[str]:
         lines = []
@@ -132,16 +133,32 @@ class Demo:
         """A random dish id from the demo subset."""
         return str(np.random.default_rng().choice(self.dishes))
 
-    def own_photo(self, path: str | None, true_kcal: float | None) -> tuple[str, np.ndarray | None]:
-        """Estimate an uploaded or webcam photo; also return the Grad-CAM image."""
+    def own_photo(
+        self,
+        path: str | None,
+        true_kcal: float | None,
+        chatbot: str | None = None,
+        chatbot_kcal: float | None = None,
+    ) -> tuple[str, np.ndarray | None]:
+        """Estimate an uploaded or webcam photo; also return the Grad-CAM image.
+
+        If the student typed in their own chatbot's answer, it is shown next to the CNN and
+        added to the audience board (numbers only).
+        """
         if not path:
             return "Bitte zuerst ein Foto hochladen.", None
         photo = Path(path)
         lines = ["| Schätzer | Kalorien | Erkannt |", "|---|---:|---|"]
+        cnn_kcal = None
         if self.rgb_model is not None:
-            kcal, _ = predict_photo(self.rgb_model, photo, self.device)
-            lines.append(f"| {VARIANT_LABELS['rgb']} | **{kcal:.0f} kcal** | |")
+            cnn_kcal, _ = predict_photo(self.rgb_model, photo, self.device)
+            lines.append(f"| {VARIANT_LABELS['rgb']} | **{cnn_kcal:.0f} kcal** | |")
         lines += self._llm_lines(photo)
+        if chatbot and chatbot_kcal and chatbot_kcal > 0:
+            lines.append(f"| Dein {chatbot} | **{chatbot_kcal:.0f} kcal** | |")
+            if cnn_kcal is not None:
+                sub = audience.Submission(chatbot, float(chatbot_kcal), cnn_kcal)
+                self.board.add(audience.photo_key(photo), sub)
         if true_kcal:
             lines.append(f"\n**Gewogen: {true_kcal:.0f} kcal**")
         return "\n".join(lines), self._cam(data.load_rgb(photo))
@@ -178,18 +195,39 @@ def build(demo: Demo) -> gr.Blocks:
             reveal.click(demo.reveal, inputs=dish, outputs=truth)
         with gr.Tab("Eigenes Foto"):
             gr.Markdown(
-                "Foto senkrecht von oben, ca. 40 cm Abstand, ganzer Teller im Bild. "
-                "Auf dem Handy öffnet «Upload» direkt die Kamera."
+                "1. Teller **senkrecht von oben** fotografieren, ganzer Teller im Bild. "
+                "Auf dem Handy öffnet «Upload» direkt die Kamera.\n"
+                "2. Dasselbe Foto mit diesem Prompt in **deinen** ChatGPT, Claude oder Gemini "
+                "geben und die kcal-Zahl unten eintragen.\n"
+                "3. «Schätzen» drücken: CNN gegen deinen Chatbot."
             )
+            gr.Textbox(value=PROMPT, label="Prompt für deinen Chatbot", lines=4, buttons=["copy"])
             upload = gr.Image(
                 type="filepath", sources=["upload", "webcam", "clipboard"], label="Foto"
             )
-            weighed = gr.Number(label="Gewogene kcal (optional)")
+            with gr.Row():
+                chatbot = gr.Dropdown(
+                    list(audience.CHATBOTS), value="ChatGPT", label="Dein Chatbot"
+                )
+                chatbot_kcal = gr.Number(label="kcal laut deinem Chatbot (optional)")
+                weighed = gr.Number(label="Gewogene kcal (optional)")
             go = gr.Button("Schätzen", variant="primary")
             with gr.Row():
                 own_out = gr.Markdown()
                 own_cam = gr.Image(label="Grad-CAM: wohin schaut das CNN?")
-            go.click(demo.own_photo, inputs=[upload, weighed], outputs=[own_out, own_cam])
+            go.click(
+                demo.own_photo,
+                inputs=[upload, weighed, chatbot, chatbot_kcal],
+                outputs=[own_out, own_cam],
+            )
+        with gr.Tab("Publikum"):
+            gr.Markdown(
+                "Alle eingetragenen Chatbot-Antworten gegen das CNN. Es werden nur Zahlen "
+                "gespeichert, keine Fotos, und nur bis die Demo beendet wird."
+            )
+            refresh = gr.Button("Aktualisieren", variant="primary")
+            board_md = gr.Markdown()
+            refresh.click(demo.board.summary, outputs=board_md)
     return ui
 
 
