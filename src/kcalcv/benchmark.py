@@ -43,7 +43,7 @@ def run_llm(
 
     Args:
         root: Nutrition5k root.
-        provider: ``claude`` or ``openai``.
+        provider: ``claude``, ``openai`` or ``deepseek``.
         model_id: Model id (for the cache key).
         call: Provider estimator.
         cache: Answer cache.

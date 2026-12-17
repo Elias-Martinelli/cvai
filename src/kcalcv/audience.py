@@ -12,7 +12,7 @@ from pathlib import Path
 
 import pandas as pd
 
-CHATBOTS = ("ChatGPT", "Claude", "Gemini", "anderer")
+CHATBOTS = ("ChatGPT", "Claude", "Gemini", "DeepSeek", "anderer")
 
 
 @dataclass(frozen=True)

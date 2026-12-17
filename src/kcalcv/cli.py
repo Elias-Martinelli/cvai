@@ -19,7 +19,7 @@ NVREAL_DIR = Path("data/nvreal")
 MODEL_DIR = Path("models")
 RUNS_DIR = Path("runs")
 LLM_CACHE = RUNS_DIR / "llm_cache.jsonl"
-PROVIDERS = ("claude", "openai")
+PROVIDERS = ("claude", "openai", "deepseek")
 
 
 def _estimators(names: list[str]) -> dict[str, tuple[str, Estimator]]:
@@ -35,6 +35,11 @@ def _estimators(names: list[str]) -> dict[str, tuple[str, Estimator]]:
             from kcalcv import llm_openai
 
             est = llm_openai.OpenAIEstimator()
+            out[name] = (est.model, est)
+        elif name == "deepseek":
+            from kcalcv import llm_deepseek
+
+            est = llm_deepseek.DeepSeekEstimator()
             out[name] = (est.model, est)
     return out
 

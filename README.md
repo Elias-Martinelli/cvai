@@ -13,7 +13,7 @@ Pipeline:
    dem Teller. Daraus Essensfläche und Volumen (ml) mit der Kamerageometrie aus dem Paper.
 3. **CNN** (`model.py`, ResNet-50, ImageNet-vortrainiert) in vier Varianten wie Tabelle 3
    im Paper: nur Foto, Foto + Höhenkarte als 4. Kanal, Foto + Volumen, beides.
-4. **Vision-LLMs** (`llm_claude.py`, `llm_openai.py`) auf denselben Testgerichten.
+4. **Vision-LLMs** (`llm_claude.py`, `llm_openai.py`, `llm_deepseek.py`) auf denselben Testgerichten.
 5. **Eigene Gerichte**: Handyfoto + Küchenwaage, alle Schätzer im Vergleich.
 6. **Demo** (Gradio): Publikum schätzt, Modelle schätzen, dann «Auflösen».
 
@@ -59,13 +59,17 @@ Lizenzen: Nutrition5k (Thames et al., Google Research, CC BY 4.0) und NutritionV
 
 Claude: Browser-Anmeldung mit `ant auth login` (falls die `ant`-CLI installiert ist) oder
 einen API-Key aus der Claude Console als `ANTHROPIC_API_KEY` setzen.
-OpenAI: `OPENAI_API_KEY` und `KCALCV_OPENAI_MODEL` setzen (Modell-ID nach Wahl). Alles kann in
-eine `.env` im Projektordner (ist in `.gitignore`):
+OpenAI: `OPENAI_API_KEY` und `KCALCV_OPENAI_MODEL` setzen (Modell-ID nach Wahl).
+DeepSeek: `DEEPSEEK_API_KEY` von [platform.deepseek.com](https://platform.deepseek.com/api_keys)
+setzen. Standardmodell ist `deepseek-flash`, das einzige DeepSeek-Modell mit Bildeingabe
+(`deepseek-v4-pro` nimmt keine Bilder). Alles kann in eine `.env` im Projektordner (ist in
+`.gitignore`):
 
 ```
 ANTHROPIC_API_KEY=...
 OPENAI_API_KEY=...
 KCALCV_OPENAI_MODEL=...
+DEEPSEEK_API_KEY=...
 # optional, Standard ist claude-opus-5-5:
 # KCALCV_CLAUDE_MODEL=claude-opus-5-5
 ```
@@ -78,6 +82,7 @@ anderes Modell im selben Aufruf.
 uv run kcalcv llm-bench claude --limit 100              # 100 Testgerichte
 uv run kcalcv llm-bench claude --limit 100 --with-mass  # Gewicht wird verraten: hilft das?
 uv run kcalcv llm-bench openai --limit 100
+uv run kcalcv llm-bench deepseek --limit 100
 uv run kcalcv report
 ```
 
@@ -105,8 +110,8 @@ pasta.jpg,Pasta Bolognese,420,610,Mensa HSLU
 Dann:
 
 ```bash
-uv run kcalcv own                              # nur CNN (gratis)
-uv run kcalcv own --providers claude openai    # plus LLMs
+uv run kcalcv own                                       # nur CNN (gratis)
+uv run kcalcv own --providers claude openai deepseek    # plus LLMs
 ```
 
 Ergebnis: Tabelle im Terminal und `runs/own_results.csv`. Das CNN sieht bei Handyfotos nur

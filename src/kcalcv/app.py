@@ -197,8 +197,8 @@ def build(demo: Demo) -> gr.Blocks:
             gr.Markdown(
                 "1. Teller **senkrecht von oben** fotografieren, ganzer Teller im Bild. "
                 "Auf dem Handy öffnet «Upload» direkt die Kamera.\n"
-                "2. Dasselbe Foto mit diesem Prompt in **deinen** ChatGPT, Claude oder Gemini "
-                "geben und die kcal-Zahl unten eintragen.\n"
+                "2. Dasselbe Foto mit diesem Prompt in **deinen** ChatGPT, Claude, Gemini "
+                "oder DeepSeek geben und die kcal-Zahl unten eintragen.\n"
                 "3. «Schätzen» drücken: CNN gegen deinen Chatbot."
             )
             gr.Textbox(value=PROMPT, label="Prompt für deinen Chatbot", lines=4, buttons=["copy"])
