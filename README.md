@@ -127,6 +127,12 @@ Fürs Publikum mit dem Handy: `uv run kcalcv demo --share` erzeugt einen öffent
 Folie, dann fotografieren alle direkt aus dem Browser. Wer den Link hat, kann Fotos hochladen
 und mit `--providers` deine API-Kosten auslösen, also nach der Präsentation beenden.
 
+## Präsentation
+
+[`docs/presentation.pptx`](docs/presentation.pptx): 20 Folien (CVAI HS26) mit Sprechernotizen.
+Die Folien sind Bilder; der QR-Code auf der Demo-Folie zeigt auf einen `gradio.live`-Link,
+der nach höchstens einer Woche abläuft.
+
 ## Referenzwerte (Nutrition5k-Paper, Testset)
 
 Achtung beim Vergleich: Das 2D-Modell im Paper nutzt Videobilder **von der Seite**
