@@ -14,7 +14,7 @@ wheels/
 
 # Data, models and results (see README for where the data comes from)
 data/
-models/*.pt
+models/**/*.pt
 
 # Course material (HSLU, not ours to publish)
 unterlagen/
@@ -23,3 +23,4 @@ unterlagen/
 
 # Gradio local cache
 .gradio/
+.DS_Store

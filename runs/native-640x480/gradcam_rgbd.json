@@ -1,0 +1,9 @@
+{
+  "variant": "rgbd",
+  "n": 507,
+  "mean_cam_on_food": 0.6212749075883024,
+  "mean_food_area": 0.2040756012088477,
+  "share_dishes_cam_more_on_food_than_area": 0.9567901234567902,
+  "cam_on_food_worst_quarter": 0.6136626427136694,
+  "cam_on_food_rest": 0.6237431896593687
+}
