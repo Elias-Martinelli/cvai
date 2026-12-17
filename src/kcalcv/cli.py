@@ -8,13 +8,14 @@ from pathlib import Path
 import torch
 from dotenv import load_dotenv
 
-from kcalcv import benchmark, download, explain, features, own, train
+from kcalcv import benchmark, data, download, explain, features, nvreal, own, train
 from kcalcv.llm import EstimateCache, Estimator
 from kcalcv.model import VARIANTS
 
 DATA_DIR = Path("data/n5k")
 CACHE_DIR = Path("data/cache")
 OWN_DIR = Path("data/own")
+NVREAL_DIR = Path("data/nvreal")
 MODEL_DIR = Path("models")
 RUNS_DIR = Path("runs")
 LLM_CACHE = RUNS_DIR / "llm_cache.jsonl"
@@ -104,6 +105,21 @@ def _cmd_gradcam(args: argparse.Namespace) -> None:
         print(json.dumps(summary, indent=2))
 
 
+def _cmd_nvreal(args: argparse.Namespace) -> None:
+    device = _device()
+    photos = nvreal.load_photos(NVREAL_DIR)
+    table = nvreal.score_cnn(photos, train.load_model(MODEL_DIR / "rgb.pt", device), device)
+    estimators = _estimators(args.providers)
+    table = nvreal.add_llms(table, photos, estimators, EstimateCache(LLM_CACHE), args.limit)
+    train_ids = data.load_split(DATA_DIR, "train")
+    meta = data.load_metadata(DATA_DIR)
+    summary = nvreal.summarise(table, meta.loc[meta.index.isin(train_ids), "kcal"].to_numpy())
+    RUNS_DIR.mkdir(exist_ok=True)
+    table.to_csv(RUNS_DIR / "nvreal_dishes.csv")
+    summary.to_csv(RUNS_DIR / "nvreal_summary.csv", index=False)
+    print(summary.round(2).to_string(index=False))
+
+
 def _cmd_demo(args: argparse.Namespace) -> None:
     from kcalcv import app  # gradio is slow to import; only load it for the demo
 
@@ -151,6 +167,11 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("gradcam", help="Grad-CAM example grid and focus statistics")
     p.add_argument("variants", nargs="*", default=["rgb"], choices=VARIANTS)
     p.set_defaults(func=_cmd_gradcam)
+
+    p = sub.add_parser("nvreal", help="external test: NutritionVerse-Real phone photos")
+    p.add_argument("--providers", nargs="*", default=[], choices=PROVIDERS)
+    p.add_argument("--limit", type=int, default=50, help="dishes per LLM (costs money)")
+    p.set_defaults(func=_cmd_nvreal)
 
     p = sub.add_parser("demo", help="Gradio app for the live demo")
     p.add_argument("--providers", nargs="*", default=[], choices=PROVIDERS)

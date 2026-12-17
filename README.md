@@ -86,6 +86,20 @@ uv run kcalcv own --providers claude openai    # plus LLMs
 Ergebnis: Tabelle im Terminal und `runs/own_results.csv`. Das CNN sieht bei Handyfotos nur
 das Foto (keine Tiefe), also die Variante `rgb`.
 
+## Externer Test: NutritionVerse-Real
+
+[NutritionVerse-Real](https://www.kaggle.com/datasets/nutritionverse/nutritionverse-real):
+889 iPhone-Fotos von 225 gewogenen Gerichten, nie im Training gesehen. Download braucht ein
+Kaggle-Konto; das ZIP nach `data/nvreal/` entpacken. Dann:
+
+```bash
+uv run kcalcv nvreal                                  # nur CNN (gratis), ~3 min
+uv run kcalcv nvreal --providers claude --limit 50    # plus LLM, kostet Geld
+```
+
+Ergebnis: `runs/nvreal_summary.csv` und `runs/nvreal_dishes.csv`. `in_train_range` sind nur
+Gerichte bis zum 99-%-Quantil der Nutrition5k-Trainingskalorien.
+
 ## Grad-CAM: wohin schaut das CNN?
 
 ```bash
