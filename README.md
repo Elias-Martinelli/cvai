@@ -27,7 +27,33 @@ uv run kcalcv train         # alle 4 Varianten, ~20 min auf der RTX 2000
 uv run kcalcv report        # Tabelle in runs/report.md
 ```
 
-Daten, Modelle und Resultate liegen in `data/`, `models/`, `runs/` und sind nicht im Git.
+Resultate (`runs/`) und Kennzahlen der Modelle (`models/*_metrics.json`, `*_test.csv`) sind im
+Git. Daten und trainierte Gewichte sind zu gross dafür und hängen am
+[Release v1.0](https://github.com/Elias-Martinelli/cvai/releases/tag/v1.0).
+
+### Abkürzung: alles herunterladen statt neu rechnen
+
+Spart Download, Feature-Berechnung und Training. Im Projektordner:
+
+```bash
+gh release download v1.0 --repo Elias-Martinelli/cvai --dir release
+for f in release/*.zip; do unzip -q -o "$f"; done
+uv sync
+uv run kcalcv report        # sofort, ohne Training
+uv run kcalcv demo          # Demo mit den trainierten Modellen
+```
+
+Ohne `gh`: die fünf ZIP-Dateien im Release im Browser laden und im Projektordner entpacken.
+
+| Datei | Inhalt | Grösse |
+|---|---|---:|
+| `models.zip` | `models/*.pt`, vier trainierte ResNet-50 | 350 MB |
+| `cache.zip` | `data/cache/`, Segmentierung + Features (ersetzt `features`) | 384 MB |
+| `nutrition5k_part1.zip`, `_part2.zip` | `data/n5k/`, Fotos + Tiefe von oben | 2 × 1 GB |
+| `nutritionverse_real.zip` | `data/nvreal/`, Handyfotos für den externen Test | 1.1 GB |
+
+Lizenzen: Nutrition5k (Thames et al., Google Research, CC BY 4.0) und NutritionVerse-Real
+(Kaggle `nutritionverse/nutritionverse-real`, CC BY 4.0), unverändert weitergegeben.
 
 ## LLM-Zugang (kostet Geld)
 
