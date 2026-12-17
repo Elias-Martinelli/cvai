@@ -21,3 +21,6 @@ runs/
 unterlagen/
 *.zip
 *:Zone.Identifier
+
+# Gradio local cache
+.gradio/
