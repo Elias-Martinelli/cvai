@@ -123,7 +123,7 @@ def _cmd_nvreal(args: argparse.Namespace) -> None:
 def _cmd_demo(args: argparse.Namespace) -> None:
     from kcalcv import app  # gradio is slow to import; only load it for the demo
 
-    app.launch(DATA_DIR, MODEL_DIR, LLM_CACHE, args.providers, share=False)
+    app.launch(DATA_DIR, MODEL_DIR, LLM_CACHE, args.providers, share=args.share)
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -175,6 +175,11 @@ def build_parser() -> argparse.ArgumentParser:
 
     p = sub.add_parser("demo", help="Gradio app for the live demo")
     p.add_argument("--providers", nargs="*", default=[], choices=PROVIDERS)
+    p.add_argument(
+        "--share",
+        action="store_true",
+        help="public gradio.live link, e.g. for phones (up to a week)",
+    )
     p.set_defaults(func=_cmd_demo)
     return parser
 

@@ -177,7 +177,10 @@ def build(demo: Demo) -> gr.Blocks:
             )
             reveal.click(demo.reveal, inputs=dish, outputs=truth)
         with gr.Tab("Eigenes Foto"):
-            gr.Markdown("Foto senkrecht von oben, ca. 40 cm Abstand, ganzer Teller im Bild.")
+            gr.Markdown(
+                "Foto senkrecht von oben, ca. 40 cm Abstand, ganzer Teller im Bild. "
+                "Auf dem Handy öffnet «Upload» direkt die Kamera."
+            )
             upload = gr.Image(
                 type="filepath", sources=["upload", "webcam", "clipboard"], label="Foto"
             )

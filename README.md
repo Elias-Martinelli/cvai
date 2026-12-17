@@ -122,6 +122,11 @@ Segmentierung, Höhenkarte und alle Schätzungen → «Auflösen» zeigt die gem
 Tab «Eigenes Foto»: Upload oder Webcam. Tipp: LLM-Antworten vorher einmal abrufen (Cache),
 dann ist die Live-Demo schnell und ohne Netzrisiko.
 
+Fürs Publikum mit dem Handy: `uv run kcalcv demo --share` erzeugt einen öffentlichen
+`*.gradio.live`-Link (bis zu 1 Woche gültig, läuft über deinen Laptop). Als QR-Code auf eine
+Folie, dann fotografieren alle direkt aus dem Browser. Wer den Link hat, kann Fotos hochladen
+und mit `--providers` deine API-Kosten auslösen, also nach der Präsentation beenden.
+
 ## Referenzwerte (Nutrition5k-Paper, Testset)
 
 Achtung beim Vergleich: Das 2D-Modell im Paper nutzt Videobilder **von der Seite**
