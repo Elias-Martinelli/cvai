@@ -131,6 +131,20 @@ uv run kcalcv nvreal --providers claude --limit 50    # plus LLM, kostet Geld
 Ergebnis: `runs/nvreal_summary.csv` und `runs/nvreal_dishes.csv`. `in_train_range` sind nur
 Gerichte bis zum 99-%-Quantil der Nutrition5k-Trainingskalorien.
 
+### Einzelnes Lebensmittel oder ganzes Gericht?
+
+Vergleicht CNN und ein LLM nach Anzahl Zutaten (Nutrition5k) bzw. Lebensmittel-Sorten
+(NutritionVerse), auf genau den Gerichten, die das LLM gesehen hat. Braucht die Resultate von
+`llm-bench <provider>` und `nvreal --providers <provider>`, kostet selbst nichts:
+
+```bash
+uv run kcalcv complexity deepseek   # runs/deepseek_by_complexity.csv und .png
+```
+
+Stand 17.12.2026 mit DeepSeek (`deepseek-flash`, 199 Labor- und 225 Handyfotos): Im Labor ist
+das CNN besser (18 % gegen 36 % Fehler), auf Handyfotos DeepSeek (74 % gegen 54 %). Auf
+Handyfotos steigt der Median-Fehler von DeepSeek von 26 % (eine Sorte) auf 38 % (vier und mehr).
+
 ## Grad-CAM: wohin schaut das CNN?
 
 ```bash

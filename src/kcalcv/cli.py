@@ -8,7 +8,7 @@ from pathlib import Path
 import torch
 from dotenv import load_dotenv
 
-from kcalcv import benchmark, data, download, explain, features, nvreal, own, train
+from kcalcv import benchmark, complexity, data, download, explain, features, nvreal, own, train
 from kcalcv.llm import EstimateCache, Estimator
 from kcalcv.model import VARIANTS
 
@@ -110,6 +110,11 @@ def _cmd_gradcam(args: argparse.Namespace) -> None:
         print(json.dumps(summary, indent=2))
 
 
+def _cmd_complexity(args: argparse.Namespace) -> None:
+    table = complexity.run(DATA_DIR, MODEL_DIR, RUNS_DIR, args.provider)
+    print(table.round(1).to_string(index=False))
+
+
 def _cmd_nvreal(args: argparse.Namespace) -> None:
     device = _device()
     photos = nvreal.load_photos(NVREAL_DIR)
@@ -177,6 +182,10 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--providers", nargs="*", default=[], choices=PROVIDERS)
     p.add_argument("--limit", type=int, default=50, help="dishes per LLM (costs money)")
     p.set_defaults(func=_cmd_nvreal)
+
+    p = sub.add_parser("complexity", help="single foods vs. whole meals: CNN vs. one LLM")
+    p.add_argument("provider", nargs="?", default="deepseek", choices=PROVIDERS)
+    p.set_defaults(func=_cmd_complexity)
 
     p = sub.add_parser("demo", help="Gradio app for the live demo")
     p.add_argument("--providers", nargs="*", default=[], choices=PROVIDERS)
