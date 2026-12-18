@@ -1,2 +1,201 @@
 dish_id,kcal_true,kcal_pred,mass_true,mass_pred,dish,ingredients_true
 dish_1565898230,780.202026,600.0,500.0,390.0,"mixed plate with fish/tofu, green beans, salad, grains, and sausage-meat sauté",garlic; bell peppers; beef; cherry tomatoes; brown rice; ginger; olive oil; vinegar; spinach (cooked); lime; shallots; bok choy; salmon; millet; vinaigrette; jalapenos; spinach (raw); green beans; feta cheese; cucumbers; lettuce; cilantro; lemon juice; onions; salt; chili; olives
+dish_1561654374,326.35553,370.0,251.0,300.0,scrambled eggs with roasted Brussels sprouts and mixed green salad,blackberries; mixed greens; raspberries; scrambled eggs; brussels sprouts; olive oil; pepper; salt; vinaigrette; granola
+dish_1566838378,286.210022,210.0,482.0,310.0,"plate with scrambled eggs, pineapple, watermelon, raspberries, and blackberries",scrambled eggs; watermelon; berries; pineapple
+dish_1563909469,72.402824,45.0,64.0,65.0,Small baby spinach salad with shaved parmesan and a lemon/onion sliver,tomatoes; spinach (raw); vinegar; cucumbers; olive oil; mustard greens; mustard; garlic; salt
+dish_1562788568,289.203369,500.0,230.0,300.0,"rice with vegetables, corn on the cob, and fried breaded piece",garlic; pilaf; green onions; onions; country rice; olive oil; salt; corn on the cob; fish
+dish_1565035802,69.200005,62.0,250.0,245.0,"Raw vegetable plate: cauliflower florets, cherry tomatoes, sliced green bell pepper, and red onion rings",onions; cherry tomatoes; cauliflower; bell peppers
+dish_1558461760,10.98,15.0,61.0,85.0,five cherry tomatoes in a white bowl,cherry tomatoes
+dish_1559239256,60.16,47.0,128.0,100.0,whole orange/tangerine on white square plate,orange
+dish_1562172600,263.599976,470.0,370.0,300.0,scrambled eggs with roasted potato chunks and white cheese/butter,egg whites; roasted potatoes
+dish_1564675380,87.331001,80.0,23.0,15.0,single cooked bacon strip,turkey bacon
+dish_1558110335,37.869999,180.0,7.0,65.0,Three bite-sized pieces of fried/glazed chicken,bacon
+dish_1558630176,73.839996,88.0,142.0,170.0,whole red-green apple,apple
+dish_1558641253,116.709999,55.0,110.0,65.0,two chunks of cooked yellow corn on the cob,corn on the cob
+dish_1561574848,182.258301,205.0,155.0,160.0,"mixed green salad with sliced chicken, cherry tomato, and cheese",basil; feta cheese; pepper; shallots; cucumbers; olive oil; blueberries; wheat berry; vinegar; chard; chicken; cherry tomatoes; bell peppers; onions; mustard; white wine; lemon juice; cream; oregano; vinaigrette; olives; mushroom; arugula; walnuts; garlic; butter; salt; rosemary; lettuce; thyme
+dish_1558544663,141.440002,210.0,208.0,240.0,bowl of cooked oatmeal porridge with small brown bits,oatmeal
+dish_1564686966,153.204697,110.0,65.0,45.0,two slices of cooked steak/roast meat,ketchup; millet; salt; bell peppers; olive oil; spinach (raw); steak; vinegar; onions
+dish_1564689078,72.360779,40.0,55.0,65.0,small portion of sautéed greens with three blueberries,almonds; olive oil; mustard; parsley; carrot; salt; blueberries; spinach (raw); vinegar
+dish_1565123881,406.821747,940.0,515.0,510.0,"Plate with creamy egg-and-vegetable salad, flatbread pizza slice, roast meat, and roasted potatoes/vegetables",caesar salad; olive oil; onions; cheese pizza; zucchini; spinach (cooked); millet; shallots; bok choy; salt; beef; chayote squash; vinegar
+dish_1563551220,561.703552,390.0,558.0,460.0,"breakfast plate with oatmeal, scrambled egg whites, roasted potato cubes, yogurt, berries, and fruit chunks",cream cheese; berries; greek yogurt; milk; chia seeds; bagels; egg whites; olive oil; sweet potato
+dish_1560456305,26.391596,4.0,21.0,15.0,Small portion of fresh arugula (rocket) leaves on a white plate,mixed greens; lettuce; pumpkin seeds; mustard; salt; olive oil; vinegar; arugula; carrot
+dish_1562690917,69.061707,55.0,122.0,135.0,Steamed broccoli florets with sliced strawberries and blueberries,broccoli; olive oil; berries
+dish_1559157919,37.094574,45.0,39.0,70.0,"mixed green salad with arugula, spinach, a few blueberries, and walnut pieces",pepper; spinach (raw); arugula; blueberries; vinegar; chard; mustard; olive oil; walnuts; salt
+dish_1563295044,241.975372,480.0,158.0,205.0,glazed bacon with roasted sweet potato and pineapple chunks,yam; sweet potato; pineapple; olive oil; bacon
+dish_1558549413,682.15802,465.0,118.0,80.0,whole almonds in a square bowl,almonds
+dish_1558720133,14.25,20.0,57.0,80.0,raw cauliflower florets,cauliflower
+dish_1567007814,73.0,160.0,152.0,325.0,"fruit plate with strawberries, berries, melon/papaya, and pineapple chunks",pineapple; berries; raspberries; cantaloupe
+dish_1559849053,381.528015,270.0,125.0,150.0,Plate of fresh cherries and whole almonds,grapes; almonds
+dish_1563565415,303.477142,230.0,284.0,230.0,"takeout plate with white fish, salad greens, and corn on the cob",lemon juice; parsley; cherry tomatoes; eggs; corn on the cob; mushroom; thyme; kale; carrot; garlic; bok choy; fish; shallots; ground turkey; cream; onions; celery; olive oil; wheat berry; chive; chard; salt; white rice
+dish_1565123816,250.916733,340.0,110.0,160.0,Small slice of cheese-pepperoni flatbread pizza with sliced cooked beef and greens,vinegar; millet; bok choy; beef; cheese pizza; salt; spinach (cooked); shallots; onions; olive oil
+dish_1562168696,95.114838,50.0,141.0,150.0,"small fruit and lettuce plate with honeydew, strawberries, blueberries, and greens",raspberries; vinaigrette; berries; granola; blackberries; mixed greens; honeydew melons
+dish_1565898128,209.030762,360.0,134.0,190.0,white fish fillet with rice/risotto and flaky side,shallots; garlic; salmon; cilantro; onions; lime; olive oil; ginger; jalapenos; brown rice; spinach (raw); salt; lemon juice; chili
+dish_1565035746,43.099998,40.0,149.0,135.0,Cauliflower florets with sliced red onion,onions; cauliflower
+dish_1563295016,127.879997,210.0,79.0,100.0,bacon with pineapple chunks,bacon; pineapple
+dish_1557936599,22.049999,28.0,63.0,75.0,steamed broccoli florets on a white plate,broccoli
+dish_1566316757,448.382874,440.0,819.0,410.0,cottage cheese curds with brown gravy and roasted potato cubes,sweet potato; egg whites; olive oil; salsa
+dish_1564773942,491.939545,310.0,442.0,310.0,"Plate with cubed chicken breast, mango/pineapple chunks, broccoli, cherry tomatoes, and roasted fish/chicken piece",garlic; salmon; cherry tomatoes; chicken breast; mayonnaise; chive; broccoli; shallots; pineapple; pepper; pickles; arugula; lentils; olive oil; kale; parsley; lemon juice; salt
+dish_1558717604,73.839996,62.0,142.0,140.0,nectarine on a square white plate,apple
+dish_1560526530,245.280746,410.0,242.0,260.0,"spinach salad with tomato, pineapple, roasted potatoes, beef and sausage",berries; mustard greens; parsley; tomatoes; cucumbers; vinegar; almonds; olive oil; mustard; sausage; salt; carrot; potatoes; garlic; pineapple; spinach (raw); blueberries
+dish_1560801797,25.655659,20.0,96.0,45.0,"small remnants of roasted potato, cauliflower florets, and a bit of eggplant/mushroom",olive oil; squash; salt; cauliflower
+dish_1565020796,90.599998,170.0,99.0,95.0,Scrambled egg whites with bacon,egg whites; bacon
+dish_1565117463,435.312988,700.0,248.0,300.0,Three slices of cheese pizza with creamy spinach and artichoke side,caesar salad; cheese pizza
+dish_1560801883,512.111267,495.0,315.0,310.0,"mixed plate with pepperoni pizza square, roast chicken, pork, roasted potatoes, cauliflower and vegetables",arugula; chicken breast; cherry tomatoes; spinach (raw); squash; wheat berry; parmesan cheese; garlic; rosemary; zucchini; parsley; salt; cauliflower; white rice; thyme; pepperoni pizza; pork; olive oil; onions
+dish_1559934477,25.08,200.0,57.0,110.0,small Caesar-style salad with croutons and chicken pieces,caesar salad
+dish_1563551134,246.919983,270.0,173.0,145.0,Toast with cream cheese and scrambled egg whites,bagels; cream cheese; egg whites
+dish_1561577947,623.204285,350.0,424.0,300.0,"Poached chicken breast with mixed green salad, yellow wax beans, and cherry tomato",olive oil; basil; arugula; blueberries; vinegar; mustard; walnuts; white wine; salt; rosemary; oregano; cream; mushroom; wheat berry; chard; pepper; chicken; shallots; garlic; butter; lemon juice; thyme
+dish_1563566965,370.827026,520.0,286.0,470.0,"tofu and lentil bowl with chickpeas, roasted carrots, green beans, leafy greens, olives, and peppers",salt; parsley; wild rice; blueberries; olive oil; arugula; chard; mustard; pecans; vinegar; mustard greens; chickpeas; garlic; pepper
+dish_1565986702,211.343994,420.0,204.0,190.0,"Pan-fried fish fillets with spinach, chickpeas, and light sauce",lemon juice; wheat berry; parsley; cherry tomatoes; fish; salt; garlic; shallots; chive; olive oil; chard
+dish_1562774159,90.76355,58.0,129.0,165.0,"Small fruit and leafy green salad plate (cantaloupe/mango chunks, strawberries, blueberries, spinach)",raspberries; vinaigrette; cantaloupe; granola; blackberries; mixed greens; berries
+dish_1560203400,293.279999,330.0,104.0,120.0,single slice of pepperoni pizza,pepperoni pizza
+dish_1563984242,402.117035,300.0,753.0,430.0,"egg white scramble with mango, cantaloupe/papaya, and roasted potato cubes",sweet potato; egg whites; pineapple; olive oil; cantaloupe
+dish_1562008936,57.639999,200.0,131.0,105.0,"Caesar-style green salad with romaine, parmesan and croutons in creamy dressing",caesar salad
+dish_1560526447,88.592773,55.0,70.0,105.0,Small salad of roasted green bell peppers and mixed red/green lettuce leaves,salt; carrot; cucumbers; almonds; mustard greens; olive oil; mustard; parsley; vinegar; spinach (raw); blueberries; garlic; tomatoes
+dish_1561662190,117.318321,150.0,104.0,145.0,"mixed green salad with brown rice/quinoa, roasted mushroom/eggplant, and tomato",salt; brown rice; mixed greens; olive oil; parsley; onions; lemon juice; vinegar; millet; apple
+dish_1557862345,103.949997,130.0,63.0,50.0,chopped pieces of bread/baguette in a white bowl,chicken
+dish_1560368019,436.965942,690.0,301.0,420.0,"Plate with baby spinach, sautéed mushrooms and onions, grilled chicken pieces, and a slice of cheese pizza with jalapeño",pizza; salt; green onions; onions; olive oil; country rice; eggplant; spinach (raw); fish; asparagus; garlic
+dish_1561147967,177.980042,270.0,85.0,160.0,rectangular cheese pizza slice with mixed green salad,chard; vinegar; mustard; olive oil; carrot; salt; raspberries; cheese pizza; blueberries; arugula; almonds
+dish_1558720236,887.823059,550.0,407.0,380.0,"plate with cooked carrots, cauliflower, almonds, and a small apple",apple; carrot; cauliflower; almonds
+dish_1566502437,74.564041,75.0,64.0,115.0,sautéed spinach with mixed vegetables,vinegar; spinach (raw); sun dried tomatoes; garlic; onions; cucumbers; mustard; salt; olive oil
+dish_1560444869,14.040001,18.0,39.0,35.0,Three small pieces of pale fruit (apple or melon) on a square white plate,honeydew melons
+dish_1558718587,10.25,18.0,41.0,70.0,Raw cauliflower florets,cauliflower
+dish_1561663606,474.503387,300.0,347.0,195.0,fried rice with bone-in cooked fish and corn on the cob,garlic; carrot; parsley; olive oil; basil; rosemary; lemon juice; brown rice; chard; salt; corn on the cob; chicken; chive
+dish_1564773876,258.327576,200.0,219.0,190.0,"plate with cherry tomatoes, broccoli, and roasted meat/fish",cherry tomatoes; pepper; salmon; lentils; lemon juice; parsley; chive; broccoli; pickles; mayonnaise; kale; arugula; olive oil; salt; garlic; shallots
+dish_1560975628,348.272644,760.0,296.0,450.0,"Plate with salad, lasagna, glazed fried chicken pieces, mixed rice with vegetables, and broccoli",broccoli; hominy; olive oil; bell peppers; garlic; parsley; caesar salad; jalapenos; cabbage; wheat berry; tomatoes; chili; lime; salt; cheese pizza; lemon juice; chicken thighs
+dish_1562099076,110.181,100.0,61.0,70.0,White plate with a few carrot slices and a small piece of herbed bread,olive oil; pepper; cheese pizza; salt; carrot
+dish_1562788536,245.132004,300.0,190.0,290.0,"Brown rice and lentil pilaf with spinach, carrot and red pepper, served with two pieces of corn on the cob",pilaf; corn on the cob
+dish_1563984140,245.439987,115.0,472.0,120.0,Chopped hard-boiled eggs (mostly egg whites with some yolk),egg whites
+dish_1563565454,350.788818,310.0,322.0,300.0,"salad greens with olives/beans, cooked white fish, and corn on the cob",carrot; cherry tomatoes; fish; chard; mushroom; wheat berry; ground turkey; thyme; bok choy; lemon juice; kale; arugula; salt; pecans; blueberries; mustard; eggs; corn on the cob; vinegar; cream; onions; celery; olive oil; parsley; chive; shallots; garlic; white rice
+dish_1567007783,50.0,60.0,106.0,170.0,"fruit plate with strawberries, blueberries, and cantaloupe",cantaloupe; berries; raspberries
+dish_1562776465,173.432449,340.0,212.0,380.0,Roasted Brussels sprouts and potato chunks,salt; pepper; sweet potato; olive oil; brussels sprouts
+dish_1561654392,494.065491,470.0,282.0,230.0,"Scrambled eggs, bacon, and mixed green salad",olive oil; bacon; raspberries; salt; mixed greens; granola; blackberries; vinaigrette; pepper; scrambled eggs; brussels sprouts
+dish_1556575327,103.300003,110.0,152.0,200.0,"Plate with Brussels sprouts, celery slices, and red grapes",celery; olives; brussels sprouts
+dish_1566850031,616.771973,520.0,662.0,390.0,"chopped chicken bowl with creamy dressing, cherry tomatoes, shredded carrot, and red onion",olives; carrot; chicken; caesar dressing; cherry tomatoes; onions
+dish_1561667238,268.80484,440.0,165.0,290.0,"sliced roast meat topped with white rice, with cauliflower/cabbage, carrots and roasted potato cubes",caesar salad; salt; sugar; garlic; soy sauce; bok choy; white rice; pork; pepper
+dish_1561574456,203.657364,330.0,217.0,250.0,"lasagna-style baked pasta slice with broccoli, cauliflower, olives, and dressed leafy salad",caesar salad; walnuts; cheese pizza; salt; mustard; vinegar; blueberries; arugula; chard; olive oil; pepper; cauliflower
+dish_1557862738,319.779999,220.0,118.0,85.0,roasted meat bites,steak
+dish_1558461692,231.240005,173.0,40.0,30.0,Bowl of whole almonds,almonds
+dish_1565638515,198.970978,200.0,165.0,190.0,Roasted green asparagus with flaked cooked fish or chicken,white rice; garlic; onions; zucchini; parsley; olive oil; rosemary; pork; green beans; arugula; salt
+dish_1564588919,335.944183,260.0,452.0,300.0,"Scrambled egg whites with oatmeal, blueberries, and roasted apple chunks",milk; greek yogurt; egg whites; blueberries; sweet potato; olive oil; chia seeds
+dish_1561405389,265.983459,285.0,223.0,205.0,grilled chicken breast with broccoli and arugula salad,white rice; chickpeas; soy sauce; arugula; ginger; spinach (raw); parsley; pears; broccoli; garlic; salt; pepper; vinegar; green beans; olive oil; lemon juice; green onions; chicken
+dish_1565030391,609.333923,230.0,313.0,270.0,"arugula-carrot salad, steamed broccoli, and rice with bean/lentil sauce",white rice; garlic; orange juice; onions; cucumbers; kale; green onions; lettuce; soy sauce; pepper; cherry tomatoes; beef; vinegar; olive oil; broccoli; lime; salt; chili; mixed greens
+dish_1560526490,141.67276,115.0,170.0,175.0,Spinach and red-leaf salad with tomato and pineapple chunks,parsley; cucumbers; blueberries; mustard greens; almonds; olive oil; mustard; spinach (raw); pineapple; salt; carrot; tomatoes; garlic; berries; vinegar
+dish_1567785739,168.576462,165.0,177.0,215.0,"Breakfast bowl with roasted potato slices, pineapple chunks, strawberries, blueberries, and green salad (spinach, carrot, bell pepper, edamame)",salt; bell peppers; garlic; cucumbers; olive oil; mustard; sweet potato; vinegar; berries; pineapple; radishes
+dish_1563996441,80.239189,30.0,65.0,50.0,Arugula salad with a few small tomato pieces and light dressing,blueberries; arugula; pepper; chard; vinegar; walnuts; salt; mustard; olive oil
+dish_1568401233,490.393372,315.0,418.0,340.0,"plate with mashed pumpkin/sweet potato, rice-lentil vegetable mix, and shredded carrots",salt; squash; carrot; tuna salad; olive oil
+dish_1562700593,385.773926,590.0,384.0,390.0,"roast beef with mashed potatoes, arugula-walnut salad, and a small egg/grain side",chive; apple; millet; cauliflower; pepper; vinegar; shallots; onions; snow peas; olive oil; lemon juice; mixed greens; artichokes; spinach (cooked); fish; corn; lentils; arugula; parsley; bok choy; garlic; salt; beef
+dish_1563208439,92.610001,245.0,96.0,90.0,five small oatmeal biscuits with fresh raspberries,raspberries; chicken apple sausage
+dish_1566316726,409.522888,450.0,685.0,300.0,Scrambled eggs with roasted potato cubes,egg whites; olive oil; sweet potato
+dish_1565118782,557.521606,400.0,353.0,240.0,sliced roast pork with arugula salad and sautéed greens,shallots; salt; kale; olive oil; onions; chard; vinegar; beef; apple; mixed greens; spinach (cooked); lemon juice; parsley; bok choy; millet
+dish_1566838286,72.5,48.0,145.0,95.0,pineapple chunks,pineapple
+dish_1567785622,30.779999,35.0,54.0,95.0,Bowl of strawberries and blueberries,berries
+dish_1563389626,498.620026,180.0,360.0,150.0,Bowl of grated carrot over bread with tomato and white cheese,salt; pepper; grilled chicken; carrot; olive oil; cherry tomatoes
+dish_1565974375,459.849976,270.0,85.0,50.0,cooked bacon strips,bacon
+dish_1558718649,25.84,105.0,76.0,120.0,sweet potato chunks,cantaloupe
+dish_1567785709,131.250626,95.0,138.0,160.0,"fruit and salad bowl with pineapple, strawberries, blueberries, mixed greens, shredded carrot, and a lime wedge",radishes; berries; salt; garlic; olive oil; vinegar; cucumbers; mustard; pineapple; bell peppers
+dish_1558722125,497.166016,405.0,86.0,70.0,plate of whole almonds,almonds
+dish_1561574394,61.502373,220.0,82.0,210.0,Sautéed greens and green beans with olives and feta/egg,walnuts; caesar salad; mustard; olive oil; vinegar; blueberries; chard; arugula; pepper; salt
+dish_1565811061,380.320007,210.0,324.0,265.0,"spinach salad with chicken, carrots, and broccoli",chicken; carrot; spinach (raw); broccoli
+dish_1565020822,180.56488,300.0,193.0,180.0,bacon with egg whites and roasted sweet potato cubes,olive oil; egg whites; sweet potato; bacon
+dish_1562690950,109.061714,140.0,202.0,285.0,"plate with broccoli, strawberries, blueberries, and pineapple chunks",pineapple; broccoli; berries; olive oil
+dish_1562790824,437.071686,340.0,368.0,320.0,Sautéed spinach with carrots and scrambled egg/vegetable scramble,salt; bell peppers; garlic; mustard; cucumbers; olive oil; vinegar; country rice; onions; green onions; fish; radishes
+dish_1560444985,198.937866,290.0,264.0,450.0,"Breakfast plate: scrambled eggs, pineapple, watermelon, melon, and sautéed vegetables",honeydew melons; pineapple; radishes; bok choy; vinegar; watermelon; yam; mustard; olive oil; cucumbers; garlic; bell peppers; salt; scrambled eggs
+dish_1562774099,51.993542,55.0,40.0,75.0,small green side salad with mixed lettuce leaves,raspberries; vinaigrette; mixed greens; granola; blackberries
+dish_1558031302,56.98,120.0,74.0,90.0,Six small pieces of roasted/fried potato on a white square plate,potatoes
+dish_1562099053,98.382996,90.0,37.0,30.0,small piece of toasted flatbread,cheese pizza
+dish_1561393764,280.799988,300.0,182.0,190.0,"Broccoli, bacon strips, and scrambled eggs",broccoli; scrambled eggs; bacon
+dish_1562099157,277.531311,290.0,207.0,280.0,"Plate with roasted chicken drumstick, green beans, mixed salad with carrots, and charred flatbread",cheese pizza; carrot; garlic; olive oil; quinoa; shallots; cherry tomatoes; vinegar; squash; chicken thighs; eggplant; pepper; lettuce; lime; mixed greens; green beans; onions; lemon juice; cucumbers; mushroom; wine; salt; spinach (cooked)
+dish_1561574368,22.0,75.0,50.0,65.0,small portion of leftover salad with greens and creamy dressing,caesar salad
+dish_1567007848,100.300003,110.0,243.0,250.0,"mixed fresh fruit bowl with watermelon, strawberries, blueberries, blackberries, and mango/pineapple chunks",watermelon; raspberries; berries; cantaloupe; pineapple
+dish_1561578839,362.154694,550.0,214.0,400.0,"Cheese pizza with broccoli, cherry tomatoes, olives, and arugula salad",vinegar; mustard; cheese pizza; salt; walnuts; broccoli; pepper; olive oil; chard; arugula; blueberries
+dish_1558549605,97.5,130.0,75.0,100.0,cooked white rice,white rice
+dish_1565894910,537.113037,630.0,179.0,225.0,Cheese and meat pizza slices with a small dark chocolate cookie,pizza; cheese pizza; cookies
+dish_1564687090,498.018677,610.0,416.0,490.0,"Plate with sliced steak, roasted eggplant in tomato sauce, green beans, and lentils/grains with tofu cubes and herbs",fish; millet; white rice; ketchup; steak; spinach (raw); jalapenos; onions; wheat berry; olive oil; bell peppers; cilantro; vinegar; kale; green beans; lime; shallots; salt
+dish_1562774180,164.083557,155.0,181.0,215.0,"mixed salad with cantaloupe, berries, and roasted potato chunks",cantaloupe; raspberries; blackberries; mixed greens; roasted potatoes; granola; vinaigrette; berries
+dish_1558031237,31.620001,31.0,93.0,90.0,cantaloupe melon chunks,cantaloupe
+dish_1566851584,286.294983,470.0,222.0,240.0,cheese pizza slice with Caesar salad,caesar salad; cheese pizza
+dish_1562788506,114.587997,32.0,108.0,40.0,pieces of corn on the cob,corn on the cob
+dish_1566849862,77.049995,38.0,67.0,30.0,cooked red kidney beans,olives
+dish_1559157454,34.564575,8.0,28.0,24.0,small arugula (rocket) salad topped with two blueberries,arugula; chard; vinegar; pepper; walnuts; salt; mustard; olive oil; blueberries
+dish_1559233627,64.919998,60.0,12.0,12.0,single strip of cooked bacon on a white square plate,bacon
+dish_1568305257,837.147766,590.0,420.0,330.0,"Scrambled eggs, sliced sausage, and sautéed spinach with carrots",turkey bacon; salt; bell peppers; mustard; olive oil; cucumbers; vinegar; scrambled eggs; garlic; radishes
+dish_1558549806,781.958008,445.0,203.0,165.0,"red plate with cooked white rice, almonds, and spinach",almonds; white rice; spinach (raw)
+dish_1565974409,688.649963,450.0,228.0,120.0,Cooked bacon strips with sliced/cubed sausage,chicken apple sausage; bacon
+dish_1566849923,127.970001,55.0,240.0,200.0,shredded carrot and cherry tomatoes in a metal bowl,olives; cherry tomatoes; carrot
+dish_1560526472,113.672775,360.0,114.0,230.0,"Steak salad with mixed greens, strawberries, blueberries, and vinaigrette",salt; carrot; tomatoes; olive oil; almonds; mustard; parsley; mustard greens; vinegar; blueberries; spinach (raw); cucumbers; berries; garlic
+dish_1558722247,604.616028,420.0,343.0,300.0,"apple, almonds, and raw cauliflower florets",almonds; cauliflower; apple
+dish_1558031394,237.410004,340.0,318.0,450.0,"Plate of melon, watermelon, roasted sweet potato and potato cubes",cantaloupe; deprecated; potatoes; yam
+dish_1560368506,462.933777,340.0,378.0,250.0,Fried breaded meat with sliced roast chicken breast and melon cubes,brown rice; fish; shallots; honeydew melons; broccoli; lemon juice; parsley; pork; vinegar; cherry tomatoes; pepper; garlic; salt; country rice; basil; olive oil; onions; green onions
+dish_1565123783,93.064995,105.0,35.0,40.0,small rectangular slice of cheese pizza (pizza al taglio),cheese pizza
+dish_1558718906,282.580017,240.0,247.0,170.0,"Plate with corn rounds, almonds, carrot sticks, and cauliflower",corn on the cob; cantaloupe; cauliflower; almonds
+dish_1562790775,75.686295,28.0,40.0,60.0,Sautéed spinach with slivers of carrot/red pepper,bell peppers; cucumbers; salt; mustard; garlic; olive oil; vinegar; radishes
+dish_1558546558,254.364014,168.0,44.0,29.0,Roasted almonds on a white square plate,almonds
+dish_1559578599,229.97998,360.0,193.0,190.0,"plate with bacon, roasted potatoes, and strawberries",bacon; strawberries; sweet potato
+dish_1565020895,348.126129,560.0,416.0,250.0,"mixed breakfast plate with raspberries, blackberries, bacon, white cheese curds, orange cubes, and a grey seed-coated item",olive oil; bacon; egg whites; berries; milk; chia seeds; greek yogurt; sweet potato
+dish_1562172561,150.799988,300.0,290.0,115.0,Crumbled white brined cheese (feta/telemea style),egg whites
+dish_1563996509,365.184875,310.0,316.0,330.0,"Chicken breast with roasted potatoes, cauliflower and arugula salad",walnuts; cauliflower; oregano; arugula; mushroom; chard; wheat berry; garlic; shallots; thyme; cream; mustard; rosemary; white wine; chicken; pepper; vinegar; olive oil; blueberries; lemon juice; basil; salt; butter; roasted potatoes
+dish_1564773976,516.089478,290.0,463.0,300.0,"Plate with diced chicken, pineapple/mango, cherry tomatoes, olives, broccoli, and roasted fish/vegetable",cherry tomatoes; chicken breast; shallots; olive oil; mayonnaise; arugula; salmon; pepper; pickles; chive; olives; salt; garlic; broccoli; parsley; kale; lemon juice; lentils; pineapple
+dish_1566851704,461.160156,650.0,348.0,380.0,"Cheese pizza slice with Caesar-style salad, broccoli, and sliced chicken",quinoa; cabbage; pork; lemon juice; thyme; broccoli; cheese pizza; pepper; wheat berry; mayonnaise; jalapenos; arugula; parsley; olive oil; carrot; salt; garlic; caesar salad; shallots
+dish_1567007719,14.28,24.0,42.0,28.0,cubed sweet potato pieces,cantaloupe
+dish_1568401167,426.360016,290.0,228.0,180.0,tuna/chicken rice with mixed vegetables,tuna salad
+dish_1562168648,41.594833,12.0,32.0,50.0,small side salad of lettuce leaves with a few cucumber/greens pieces,vinaigrette; raspberries; mixed greens; granola; blackberries
+dish_1559239369,130.919998,80.0,276.0,230.0,"spinach salad with strawberries, orange, blueberries, and cherry tomato",berries; spinach (raw); orange
+dish_1560444892,39.540001,45.0,90.0,100.0,plate of pineapple chunks and honeydew melon pieces,honeydew melons; pineapple
+dish_1558376768,74.360001,86.0,143.0,165.0,whole red-yellow apple on a white plate,deprecated
+dish_1565896701,294.47345,270.0,184.0,160.0,small plate of beef pieces with sautéed greens and roasted root-vegetable cubes,chard; olive oil; kale; salt; lime; garlic; cauliflower; steak; wheat berry
+dish_1562618000,685.993896,330.0,448.0,300.0,Chicken and rice salad with broccoli and mixed greens,vinegar; olive oil; garlic; mustard greens; pepper; salt; radishes; lemon juice; thyme; brown rice; parsley; basil; arugula; chicken thighs; chickpeas; broccoli
+dish_1560975572,96.990005,245.0,159.0,320.0,Cooked cabbage with broccoli and mixed rice/vegetable side,caesar salad; wheat berry; broccoli
+dish_1562691032,419.681702,335.0,415.0,345.0,"Scrambled eggs with roasted potatoes, broccoli, strawberries, pineapple, and blueberries",berries; olive oil; pineapple; scrambled eggs; roasted potatoes; broccoli
+dish_1561148042,370.755463,440.0,245.0,360.0,"Plate with stuffed meat cutlet, mini lasagna, green beans, squash, and mixed greens",raspberries; ground turkey; cream; green beans; celery; chard; garlic; zucchini; almonds; olive oil; carrot; thyme; kale; salt; white rice; eggs; blueberries; mustard; arugula; vinegar; mushroom; onions; cheese pizza; chive
+dish_1566416701,198.53717,100.0,122.0,65.0,leftover plate of flaked fish or chicken with green vegetables,garlic; mushroom; wheat berry; olive oil; butter; salt; shallots; white wine; pepper; arugula; cream; oregano; thyme; basil; rosemary; lemon juice; chicken
+dish_1565118729,435.493286,400.0,248.0,230.0,Roasted pork/chicken pieces with sautéed greens and dark bits,shallots; salt; kale; onions; olive oil; chard; vinegar; beef; spinach (cooked); millet; bok choy
+dish_1564428102,133.219666,9.0,107.0,35.0,Small portion of chopped green salad leaves (arugula/mixed greens),salt; garlic; olive oil; mustard; pecans; chard; arugula; vinegar; blueberries
+dish_1565035774,57.5,75.0,185.0,250.0,Plate of steamed cauliflower florets with sliced green bell pepper and red onion,onions; cauliflower; bell peppers
+dish_1563998513,757.505066,720.0,599.0,470.0,"Plate with roast beef, cauliflower, roasted potatoes, chicken/fish pieces, and a fried patty",chicken; pepper; cookies; brown rice; arugula; vinegar; oregano; tatsoi; olive oil; basil; cilantro; white wine; salt; roasted potatoes; garlic; shallots; cauliflower; mushroom; steak; jalapenos; cream; wheat berry; thyme; butter; rosemary; lemon juice; parsley
+dish_1557861216,0.0,0.0,1.0,0.0,empty white bowl on napkin,plate only
+dish_1558630288,7.106,10.0,11.0,40.0,small mixed green salad,garden salad
+dish_1565117429,390.872986,460.0,147.0,175.0,Three slices of cheese pizza,cheese pizza
+dish_1565020755,43.279999,60.0,8.0,11.0,single strip of cooked bacon,bacon
+dish_1563996485,178.039185,230.0,201.0,220.0,arugula salad with roasted cauliflower and potato/sweet potato chunks,salt; pepper; blueberries; chard; arugula; vinegar; mustard; olive oil; walnuts; roasted potatoes; cauliflower
+dish_1558639787,24.75,35.0,99.0,140.0,Plate of plain/steamed cauliflower florets,cauliflower
+dish_1562703382,203.869995,255.0,145.0,180.0,"small pizza/flatbread slice with cheese, sausage and green pepper, with raspberries and blackberries",pizza; berries
+dish_1563909580,544.311523,620.0,361.0,450.0,"Plate with green beans, leafy salad, yellow rice, and cheese pizza slice",mustard greens; cucumbers; tomatoes; salt; mustard; garlic; fried rice; cheese pizza; vinegar; spinach (raw); green beans; olive oil
+dish_1563909507,117.925575,115.0,151.0,175.0,Green beans with lettuce leaves and bits of egg/garlic,mustard; garlic; tomatoes; salt; cucumbers; olive oil; mustard greens; spinach (raw); vinegar; green beans
+dish_1563984296,436.337067,560.0,871.0,480.0,"rice with red sauce, fruit cubes, roasted potatoes, and white cheese/vegetable",egg whites; olive oil; salsa; cantaloupe; sweet potato; pineapple
+dish_1565638599,368.698364,410.0,279.0,315.0,"Asparagus, fried rice, breaded chicken pieces, and mushroom-vegetable stir-fry",parmesan cheese; arugula; white rice; garlic; parsley; onions; olive oil; green beans; pork; wheat berry; spinach (raw); chicken breast; cherry tomatoes; quinoa; salt; rosemary; zucchini; thyme
+dish_1561578865,417.185303,505.0,246.0,400.0,"Tray with cheese pizza slices, arugula salad, broccoli and cherry tomatoes, penne pasta with snow peas",cheese; pasta; spinach (raw); olive oil; blueberries; salt; broccoli; pesto; vinegar; cherry tomatoes; pepper; arugula; chard; onions; mustard; cheese pizza; walnuts
+dish_1562009934,434.914429,520.0,369.0,350.0,Grilled chicken with brown rice and mixed green salad with chickpeas and cheese,quinoa; mixed greens; garlic; parsley; mustard; lemon juice; brown rice; arugula; vinegar; olives; shallots; pears; salt; goat cheese; thyme; olive oil
+dish_1558641164,80.079994,83.0,154.0,160.0,single fresh apple on a plate,apple
+dish_1562786103,93.081001,200.0,57.0,90.0,chocolate mousse or soft chocolate ice cream,frozen yogurt
+dish_1559157777,2.53,9.0,11.0,40.0,Fresh spinach leaves in a white square bowl,spinach (raw)
+dish_1566501594,508.048981,430.0,109.0,300.0,"rice bowl with shredded cabbage/carrot, tomato, and dark roasted meat or eggplant pieces",brownies
+dish_1560367904,76.023148,160.0,69.0,75.0,Small glazed fish/chicken piece with green garnish,olive oil; garlic; salt; green onions; onions; fish; country rice
+dish_1558546434,2.53,5.0,11.0,20.0,raw spinach leaves,spinach (raw)
+dish_1561405356,206.645203,175.0,176.0,145.0,grilled chicken slices with broccoli and arugula,ginger; vinegar; olive oil; garlic; soy sauce; broccoli; green onions; salt; chicken; white rice; spinach (raw); green beans
+dish_1563565323,229.530243,230.0,152.0,210.0,grilled fish with sweet corn pieces,eggs; corn on the cob; ground turkey; thyme; kale; celery; salt; carrot; white rice; mushroom; cream; onions; olive oil; chive; garlic
+dish_1564588859,183.586426,215.0,257.0,270.0,egg whites with chia seed pudding and fruit,egg whites; greek yogurt; milk; chia seeds
+dish_1565034635,124.089249,135.0,110.0,130.0,"Mixed green salad with black beans/olives, corn, and light dressing",cherry tomatoes; vinegar; chard; blueberries; cucumbers; salt; lettuce; walnuts; lime; pepper; arugula; olive oil; mustard; onions; mixed greens
+dish_1561405411,332.063477,480.0,282.0,330.0,"Grilled chicken with saffron rice, arugula salad, chickpeas and broccoli",green beans; broccoli; salt; pears; chicken; lemon juice; vinegar; arugula; spinach (raw); parsley; olive oil; garlic; soy sauce; green onions; chickpeas; pepper; couscous; white rice; ginger
+dish_1558376874,335.298004,220.0,58.0,38.0,Bowl of whole almonds,almonds
+dish_1558722171,24.25,44.0,97.0,170.0,cooked cauliflower florets on a plate,cauliflower
+dish_1558030383,140.660004,160.0,26.0,30.0,cooked bacon strips on a plate,bacon
+dish_1567785778,303.507507,285.0,310.0,340.0,"breakfast bowl with scrambled eggs, roasted potatoes, pineapple, berries, and green salad",pineapple; bell peppers; berries; cucumbers; salt; mustard; olive oil; garlic; greek yogurt; vinegar; radishes; milk; chia seeds; sweet potato
+dish_1565811000,342.850006,240.0,225.0,185.0,Diced chicken breast over fresh spinach salad,chicken; spinach (raw)
+dish_1561405332,18.549999,17.0,53.0,50.0,Three broccoli florets on a white plate,broccoli
+dish_1558030435,246.940002,260.0,221.0,175.0,"Roasted potato chunks, cucumber cubes, and cooked bacon",honeydew melons; potatoes; bacon
+dish_1558630207,670.596008,350.0,116.0,60.0,plate of whole almonds,almonds
+dish_1557937079,146.069992,88.0,27.0,16.0,cooked bacon strips,bacon
+dish_1566328831,941.609985,980.0,500.0,580.0,"pizza slices with ham, pineapple and onion, diced chicken breast, pineapple chunks, cherry tomatoes, and olives",pizza; cherry tomatoes; chicken; pineapple; olives
+dish_1558375732,45.540001,28.0,66.0,150.0,white bowl with 15 cherry tomatoes,grapes
+dish_1558031133,136.51001,120.0,110.0,125.0,roasted sweet potato chunks (some with skin),yam
+dish_1560368570,555.932739,380.0,452.0,310.0,"Grilled meat, sliced chicken breast, leafy green salad, and pickled cucumber/zucchini",honeydew melons; pepper; cherry tomatoes; lettuce; mixed greens; pork; mustard; olive oil; lemon juice; onions; carrot; broccoli; green onions; shallots; arugula; vinegar; brown rice; fish; pumpkin seeds; basil; parsley; country rice; salt; garlic
+dish_1568401302,716.47937,470.0,561.0,440.0,"Plate with vegetable fried rice, roasted pumpkin cubes, shredded carrots, and avocado slices",fried rice; salt; squash; carrot; avocado; olive oil; tuna salad
+dish_1565898193,291.914032,235.0,268.0,285.0,"Plate with green beans, baked fish/chicken breast, and mixed green salad",brown rice; jalapenos; green beans; salmon; vinaigrette; olives; cilantro; lime; garlic; lemon juice; bell peppers; olive oil; feta cheese; spinach (raw); ginger; cherry tomatoes; shallots; chili; salt; lettuce; onions; cucumbers
+dish_1566501575,251.693985,460.0,54.0,310.0,"Rice bowl with shredded carrots, cherry tomatoes, cabbage, and a piece of cooked meat",brownies
+dish_1558376306,372.167999,480.0,108.0,160.0,sliced cooked sausage chunks,sausage
+dish_1558113477,289.050018,175.0,50.0,30.0,white bowl of whole almonds (skin-on),almonds
+dish_1563389548,438.828003,182.0,194.0,110.0,Chopped cooked chicken breast pieces,grilled chicken
+dish_1558373008,251.558014,130.0,73.0,130.0,roasted sweet potato chunks,sausage
+dish_1557862696,19.25,120.0,77.0,90.0,"small bowl of cooked white rice with a little egg/sauce, partially eaten",cauliflower
+dish_1560801859,428.704285,385.0,262.0,235.0,"plate with pepperoni pizza, roast meat, cauliflower, roasted potato/squash, eggplant and greens",squash; onions; pepperoni pizza; arugula; parsley; garlic; white rice; cauliflower; rosemary; salt; zucchini; pork; olive oil
+dish_1565711498,246.827271,225.0,229.0,175.0,scrambled eggs with roasted Brussels sprouts,salt; pepper; brussels sprouts; scrambled eggs; olive oil
